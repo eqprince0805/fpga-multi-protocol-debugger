@@ -1,0 +1,9 @@
+# Gowin EDA build outputs
+impl/
+*.gprj.user
+temp/
+*.vo
+*.vg
+*_tmp.v
+*.bak
+*.log
